@@ -1,0 +1,35 @@
+{
+  "total_female_usernames": 40230,
+  "pct_with_underscore": 53.47,
+  "pct_with_dot": 0.0,
+  "pct_with_both_underscore_and_dot": 0.0,
+  "pct_with_no_separator": 46.53,
+  "pct_leading_separator": 2.06,
+  "pct_trailing_separator": 10.81,
+  "pct_with_any_digit": 21.92,
+  "pct_trailing_digit": 19.13,
+  "pct_leading_digit": 0.28,
+  "length_min": 3,
+  "length_max": 30,
+  "length_mean": 11.53,
+  "length_median": 11.0,
+  "length_bucket_distribution_pct": {
+    "<=5": 0.31,
+    "6-8": 11.49,
+    "9-11": 40.43,
+    "12-14": 35.21,
+    "15-18": 11.4,
+    "19+": 1.16
+  },
+  "segment_count_distribution_pct": {
+    "1": 46.53,
+    "2": 45.16,
+    "3": 7.67,
+    "4": 0.57,
+    "5": 0.05,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "15": 0.0
+  }
+}

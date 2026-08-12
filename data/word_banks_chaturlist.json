@@ -1,0 +1,133 @@
+{
+  "source": "chaturlist.db (modelos table, gender='f'), 40230 real usernames, top 300 tokens by frequency classified by LLM",
+  "generated": "2026-08-09",
+  "categories": {
+    "given_name": [
+      {"token": "mia", "count": 283}, {"token": "luna", "count": 158}, {"token": "emma", "count": 120},
+      {"token": "eva", "count": 107}, {"token": "bella", "count": 106}, {"token": "emily", "count": 104},
+      {"token": "alice", "count": 100}, {"token": "sara", "count": 89}, {"token": "sofia", "count": 81},
+      {"token": "megan", "count": 80}, {"token": "victoria", "count": 79}, {"token": "chloe", "count": 73},
+      {"token": "scarlett", "count": 72}, {"token": "zoe", "count": 67}, {"token": "lia", "count": 66},
+      {"token": "samantha", "count": 64}, {"token": "isabella", "count": 63}, {"token": "hanna", "count": 63},
+      {"token": "mary", "count": 60}, {"token": "lily", "count": 59}, {"token": "anna", "count": 58},
+      {"token": "mila", "count": 57}, {"token": "lilith", "count": 52}, {"token": "kate", "count": 50},
+      {"token": "sophie", "count": 49}, {"token": "amy", "count": 49}, {"token": "celeste", "count": 49},
+      {"token": "charlotte", "count": 49}, {"token": "ashley", "count": 48}, {"token": "alexa", "count": 47},
+      {"token": "lucy", "count": 46}, {"token": "kim", "count": 46}, {"token": "dulce", "count": 45},
+      {"token": "jade", "count": 45}, {"token": "sophia", "count": 45}, {"token": "jane", "count": 44},
+      {"token": "sarah", "count": 44}, {"token": "laura", "count": 42}, {"token": "lina", "count": 40},
+      {"token": "natasha", "count": 40}, {"token": "nicole", "count": 40}, {"token": "molly", "count": 38},
+      {"token": "sasha", "count": 37}, {"token": "maya", "count": 37}, {"token": "ana", "count": 37},
+      {"token": "olivia", "count": 37}, {"token": "nina", "count": 37}, {"token": "ariana", "count": 36},
+      {"token": "grace", "count": 36}, {"token": "naomi", "count": 35}, {"token": "aria", "count": 34},
+      {"token": "lisa", "count": 33}, {"token": "miia", "count": 33}, {"token": "lana", "count": 33},
+      {"token": "tiffany", "count": 32}, {"token": "maria", "count": 32}, {"token": "lola", "count": 32},
+      {"token": "may", "count": 32}, {"token": "camila", "count": 32}, {"token": "kira", "count": 31},
+      {"token": "ruby", "count": 31}, {"token": "valery", "count": 31}, {"token": "alana", "count": 30},
+      {"token": "amelia", "count": 30}, {"token": "antonella", "count": 30}, {"token": "mariana", "count": 30},
+      {"token": "agatha", "count": 29}, {"token": "valentina", "count": 29}, {"token": "ava", "count": 28},
+      {"token": "ella", "count": 28}, {"token": "madison", "count": 28}, {"token": "morgan", "count": 28},
+      {"token": "melissa", "count": 28}, {"token": "pamela", "count": 27}, {"token": "valeria", "count": 27},
+      {"token": "jessica", "count": 27}, {"token": "cloe", "count": 26}, {"token": "ginger", "count": 26},
+      {"token": "kelly", "count": 26}, {"token": "summer", "count": 26}, {"token": "sabrina", "count": 26},
+      {"token": "marie", "count": 25}, {"token": "dakota", "count": 25}, {"token": "julieta", "count": 25},
+      {"token": "joy", "count": 24}, {"token": "selene", "count": 24}, {"token": "venus", "count": 24},
+      {"token": "stella", "count": 24}, {"token": "lara", "count": 24}, {"token": "amara", "count": 24},
+      {"token": "elizabeth", "count": 24}, {"token": "vanessa", "count": 24}, {"token": "amanda", "count": 23},
+      {"token": "diana", "count": 23}, {"token": "karla", "count": 23}, {"token": "nika", "count": 23},
+      {"token": "ann", "count": 23}, {"token": "mara", "count": 23}, {"token": "iris", "count": 23},
+      {"token": "lilly", "count": 23}, {"token": "katy", "count": 23}, {"token": "andrea", "count": 22},
+      {"token": "caroline", "count": 22}, {"token": "karol", "count": 22}, {"token": "rachel", "count": 22},
+      {"token": "veronica", "count": 22}, {"token": "miaa", "count": 22}, {"token": "danna", "count": 22},
+      {"token": "daisy", "count": 22}, {"token": "angela", "count": 21}, {"token": "martina", "count": 21},
+      {"token": "salome", "count": 21}, {"token": "bianca", "count": 21}, {"token": "ellie", "count": 20},
+      {"token": "alicia", "count": 20}, {"token": "blair", "count": 20}
+    ],
+    "surname": [
+      {"token": "smith", "count": 72}, {"token": "rosse", "count": 60}, {"token": "miller", "count": 60},
+      {"token": "evans", "count": 57}, {"token": "taylor", "count": 57}, {"token": "brown", "count": 56},
+      {"token": "lee", "count": 54}, {"token": "jones", "count": 49}, {"token": "collins", "count": 46},
+      {"token": "rouse", "count": 46}, {"token": "monroe", "count": 41}, {"token": "cooper", "count": 39},
+      {"token": "gomez", "count": 34}, {"token": "ross", "count": 34}, {"token": "adams", "count": 34},
+      {"token": "moore", "count": 31}, {"token": "lopez", "count": 28}, {"token": "stone", "count": 28},
+      {"token": "williams", "count": 28}, {"token": "hill", "count": 26}, {"token": "vega", "count": 25},
+      {"token": "cruz", "count": 25}, {"token": "bell", "count": 24}, {"token": "parker", "count": 23},
+      {"token": "thompson", "count": 22}, {"token": "carter", "count": 22}, {"token": "blake", "count": 22},
+      {"token": "clark", "count": 21}, {"token": "walker", "count": 21}, {"token": "harper", "count": 20}
+    ],
+    "diminutive_nickname": [
+      {"token": "tay", "count": 68}, {"token": "abby", "count": 55}, {"token": "sofi", "count": 45},
+      {"token": "annie", "count": 32}, {"token": "anny", "count": 31}, {"token": "lili", "count": 29},
+      {"token": "sammy", "count": 27}, {"token": "isa", "count": 27}, {"token": "jenny", "count": 27},
+      {"token": "gaby", "count": 25}, {"token": "lexi", "count": 25}, {"token": "barbie", "count": 24},
+      {"token": "roxy", "count": 24}, {"token": "katty", "count": 23}, {"token": "dolly", "count": 23},
+      {"token": "lulu", "count": 23}, {"token": "lexy", "count": 22}
+    ],
+    "aesthetic_soft_word": [
+      {"token": "sweet", "count": 376}, {"token": "miss", "count": 232}, {"token": "love", "count": 143},
+      {"token": "queen", "count": 135}, {"token": "cute", "count": 133}, {"token": "angel", "count": 129},
+      {"token": "girl", "count": 128}, {"token": "baby", "count": 119}, {"token": "doll", "count": 101},
+      {"token": "candy", "count": 99}, {"token": "pretty", "count": 79}, {"token": "goddess", "count": 70},
+      {"token": "lady", "count": 67}, {"token": "honey", "count": 58}, {"token": "princess", "count": 56},
+      {"token": "lovely", "count": 54}, {"token": "kiss", "count": 53}, {"token": "shy", "count": 47},
+      {"token": "dream", "count": 42}, {"token": "belle", "count": 37}, {"token": "babe", "count": 34},
+      {"token": "sweett", "count": 32}, {"token": "linda", "count": 32}, {"token": "sugar", "count": 30},
+      {"token": "cutie", "count": 29}, {"token": "sweety", "count": 29}, {"token": "glow", "count": 27},
+      {"token": "sweetie", "count": 26}, {"token": "secret", "count": 25}, {"token": "beauty", "count": 25},
+      {"token": "desire", "count": 24}, {"token": "dreams", "count": 23}, {"token": "magic", "count": 23},
+      {"token": "shine", "count": 21}, {"token": "muse", "count": 21}, {"token": "bliss", "count": 20}
+    ],
+    "nature_element": [
+      {"token": "moon", "count": 133}, {"token": "rose", "count": 123}, {"token": "cherry", "count": 87},
+      {"token": "velvet", "count": 72}, {"token": "star", "count": 63}, {"token": "sky", "count": 52},
+      {"token": "bloom", "count": 46}, {"token": "amber", "count": 41}, {"token": "aurora", "count": 39},
+      {"token": "diamond", "count": 38}, {"token": "rosee", "count": 35}, {"token": "ivy", "count": 34},
+      {"token": "nova", "count": 33}, {"token": "cristal", "count": 32}, {"token": "lux", "count": 32},
+      {"token": "crystal", "count": 29}, {"token": "aura", "count": 28}, {"token": "sun", "count": 26},
+      {"token": "nyx", "count": 24}, {"token": "sunny", "count": 22}, {"token": "fire", "count": 22},
+      {"token": "storm", "count": 21}, {"token": "night", "count": 20}
+    ],
+    "animal_creature": [
+      {"token": "kitty", "count": 107}, {"token": "fox", "count": 92}, {"token": "bunny", "count": 65},
+      {"token": "foxy", "count": 41}, {"token": "raven", "count": 39}, {"token": "foxx", "count": 36},
+      {"token": "meow", "count": 28}, {"token": "cat", "count": 26}, {"token": "vixen", "count": 22}
+    ],
+    "color": [
+      {"token": "black", "count": 61}, {"token": "red", "count": 49}, {"token": "pink", "count": 47},
+      {"token": "scarlet", "count": 47}, {"token": "blue", "count": 42}, {"token": "violet", "count": 41},
+      {"token": "white", "count": 31}, {"token": "noir", "count": 31}, {"token": "grey", "count": 25}
+    ],
+    "physical_descriptor_sfw": [
+      {"token": "little", "count": 88}, {"token": "petite", "count": 64}, {"token": "mature", "count": 51},
+      {"token": "lil", "count": 40}, {"token": "dark", "count": 37}, {"token": "skinny", "count": 32},
+      {"token": "blonde", "count": 27}, {"token": "rousse", "count": 25}, {"token": "curvy", "count": 21},
+      {"token": "brunette", "count": 21}
+    ],
+    "filler_word_or_pronoun": [
+      {"token": "your", "count": 101}, {"token": "im", "count": 75}, {"token": "me", "count": 46},
+      {"token": "and", "count": 39}, {"token": "the", "count": 32}, {"token": "ur", "count": 30},
+      {"token": "of", "count": 27}, {"token": "my", "count": 25}, {"token": "as", "count": 25},
+      {"token": "in", "count": 20}, {"token": "la", "count": 20}, {"token": "you", "count": 20}
+    ],
+    "abbreviation_or_unclear": [
+      {"token": "xx", "count": 45}, {"token": "xxx", "count": 44}, {"token": "ms", "count": 36},
+      {"token": "xoxo", "count": 32}, {"token": "ch", "count": 30}, {"token": "xo", "count": 29},
+      {"token": "gh", "count": 26}, {"token": "tx", "count": 23}
+    ],
+    "ethnicity_region_descriptor": [
+      {"token": "ebony", "count": 96}, {"token": "asian", "count": 46}, {"token": "pinay", "count": 39},
+      {"token": "indian", "count": 23}
+    ],
+    "explicit_adult_descriptor": [
+      {"token": "sexy", "count": 200}, {"token": "hot", "count": 178}, {"token": "milf", "count": 79},
+      {"token": "naughty", "count": 61}, {"token": "horny", "count": 43}, {"token": "boobs", "count": 37},
+      {"token": "mistress", "count": 36}, {"token": "ass", "count": 36}, {"token": "sex", "count": 35},
+      {"token": "wild", "count": 33}, {"token": "pussy", "count": 31}, {"token": "wet", "count": 28},
+      {"token": "squirt", "count": 27}, {"token": "juicy", "count": 26}, {"token": "hottie", "count": 24},
+      {"token": "mommy", "count": 23}, {"token": "slut", "count": 23}, {"token": "bigboobs", "count": 22},
+      {"token": "lust", "count": 21}, {"token": "nasty", "count": 21}, {"token": "sexxy", "count": 21},
+      {"token": "bbw", "count": 20}, {"token": "sin", "count": 20}
+    ]
+  },
+  "note": "RESOLVED 2026-08-09: user decided full explicitness is valid, no filtering. explicit_adult_descriptor and ethnicity_region_descriptor are first-class categories in the default weighted pool, at their natural observed frequency (not boosted) - most generated usernames will be tame simply because tame tokens are more frequent, but explicit ones are equally fair game, not gated behind a flag."
+}
