@@ -1,0 +1,21 @@
+# Entorno de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Credenciales reales (el .env.example si va al repo)
+.env
+
+# Binario de Tor: son ~22MB que se bajan con el Expert Bundle oficial,
+# no tiene caso versionarlos. Para reinstalar, ver el docstring de
+# ofer/geo_tor.py.
+tools/
+
+# Datos de runtime de Tor (consenso cacheado, torrc generado, logs).
+# Se regeneran solos; el primer arranque tras borrarlos es mas lento.
+output/tor/
+output/activar-api.log
+
+# Screenshots guardados de /geo/revisar - pueden pesar y crecer sin limite,
+# no tiene caso versionarlos.
+output/capturas/
