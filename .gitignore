@@ -19,3 +19,8 @@ output/activar-api.log
 # Screenshots guardados de /geo/revisar - pueden pesar y crecer sin limite,
 # no tiene caso versionarlos.
 output/capturas/
+
+# La base de datos es DATOS, no codigo: trae los usernames reales y el
+# historial de URLs revisadas. Este repo es publico, asi que no se versiona.
+# Se crea sola al arrancar (ofer/db.py la genera con su esquema).
+output/ofer.db
